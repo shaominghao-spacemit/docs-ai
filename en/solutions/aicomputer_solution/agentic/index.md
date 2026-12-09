@@ -224,7 +224,7 @@ The diagram shows the overall architecture. The current desktop version supports
 | Task orchestration | Orchestrate composite tasks through Skill call chains, with visible steps, progress, and failures; cross-application operations use available tools. |
 | File parsing | Parse PDFs, Word documents, images, and other files locally; convert formats such as PDF → Markdown; make parsed results searchable and citable. |
 | Screenshot understanding | Take a quick screenshot to ask BiBit, using the image as input; preview, remove, or replace the screenshot before confirming upload. |
-| Capability Hub | Access the community Skill marketplace for one-click installation; expand the knowledge base and create custom Skills as capabilities grow. |
+| Agent Hub | Access the community Skill marketplace for one-click installation; expand the knowledge base and create custom Skills as capabilities grow. |
 | Developer support | Connect to the SpacemiT community knowledge base for one-click citations and answers; use preinstalled development and testing Skills for low-level and AI development; connect VibeCoding tools to help users develop with AI. |
 | Schedule and reminders | Work with the system calendar to create events through conversation, receive reminders when due, and manage Do Not Disturb periods. |
 | Memory and personalization | When memory is enabled, BiBit can save a preferred name, usual preferences, and development habits, and refer to recent conversation summaries to tailor future responses. Users can set retention periods, clear memory, and import or export memory data. |
